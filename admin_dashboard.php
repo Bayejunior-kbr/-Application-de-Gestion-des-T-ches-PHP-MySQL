@@ -531,7 +531,7 @@ require_once "traitement_admin.php";
                                     <form method="POST">
                                         <td>
                                             <input type="text" name="nom" class="form-control form-control-sm"
-                                                value="<?php echo htmlspecialchars($u['nom']); ?>">
+                                                value="<?php echo htmlspecialchars($u['nom']); ?>" >
                                         </td>
                                         <td>
                                             <input type="email" name="email" class="form-control form-control-sm"

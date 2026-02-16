@@ -20,10 +20,10 @@ if(isset($_POST['action'])&& $_POST['action'] === 'ajouter'){
     $sql = "INSERT INTO tasks (user_id, titre, description, statut) VALUES (?, ?, ?, ?)";
     $stmt = $pdo->prepare($sql);
     $stmt->execute([$user_id, $titre, $description, $statut]);
-    
     header('location: user_dashboard.php');
     exit;
 }
+
 if(isset($_GET['supprimer'])){
     $id=$_GET['supprimer'];
     $sql="DELETE FROM tasks where id=?";
@@ -53,7 +53,5 @@ if(isset($_POST['action'])&& $_POST['action'] === 'modifier'){
     header("Location: user_dashboard.php");
     exit;
 }
-
-
 
 ?>
